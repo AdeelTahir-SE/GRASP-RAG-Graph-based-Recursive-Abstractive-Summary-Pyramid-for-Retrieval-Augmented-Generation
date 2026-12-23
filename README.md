@@ -12,6 +12,7 @@ Single full model is difficult what we can do is one model that takes x amount o
 
 
 ## Second Approach using a decoder with GNN
+# GRASP-RAG: Graph-based Recursive Abstractive Summary Pyramid for Retrieval-Augmented Generation
 
 Encode each node's text into a vector with a sentence encoder.
 Message passing: the GNN updates each vector using its neighbours, so a node carries document context.
