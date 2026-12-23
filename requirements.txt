@@ -1,0 +1,9 @@
+torch>=2.1
+transformers>=4.40
+sentence-transformers>=2.7
+datasets>=2.19
+rouge-score>=0.1.2
+bert-score>=0.3.13
+pyyaml>=6.0
+numpy
+pytest

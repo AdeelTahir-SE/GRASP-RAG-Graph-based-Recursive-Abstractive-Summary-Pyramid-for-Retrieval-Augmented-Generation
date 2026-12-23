@@ -1,0 +1,33 @@
+# A few minutes end to end: checks that every stage runs. Not for real results.
+# Use on Colab before the full run (or locally on CPU, slowly).
+
+device: auto
+
+data:
+  train_docs: 40
+  test_docs: 4
+  boundary_examples: 64
+
+decoder:
+  max_input_tokens: 512
+  max_target_tokens: 128
+  num_beams: 2
+  max_new_tokens: 60
+  min_new_tokens: 10
+
+train:
+  output_dir: checkpoints_smoke
+  batch_size: 2
+  boundary_batch_size: 4
+  grad_accum: 1
+  stage_a_steps: 5
+  stage_b_steps: 5
+  stage_c1_steps: 5
+  stage_c2_steps: 5
+  log_every: 1
+  save_every: 0
+
+eval:
+  docs: 2
+  run_bertscore: false
+  run_nli: false
